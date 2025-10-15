@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Website</title>
+  <style>
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #06b6d4;
+  --secondary: #0891b2;
+  --accent: #67e8f9;
+}
+
+body {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: white;
+}
+
+header {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.section {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+}
+
+button, .btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+h1, h2, h3 {
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+a {
+  color: var(--accent);
+}
+
+/* Custom Styles */
+.container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.fixed {
+  position: fixed;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.top-0 {
+  top: 0;
+}
+
+.z-50 {
+  z-index: 50;
+}
+
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.flex {
+  display: flex;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.tracking-wide {
+  letter-spacing: 0.025em;
+}
+
+.space-x-6 > *:not(:first-child) {
+  margin-left: 1.5rem;
+}
+
+.hover\:text-accent:hover {
+  color: var(--accent);
+}
+
+.transition {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.duration-300 {
+  transition-duration: 300ms;
+}
+
+.ease-in-out {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.pt-24 {
+  padding-top: 6rem;
+}
+
+.py-20 {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-12 {
+  margin-bottom: 3rem;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.relative {
+  position: relative;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.transform {
+  transform: var(--tw-transform);
+}
+
+.hover\:scale-105:hover {
+  --tw-scale-x: 1.05;
+  --tw-scale-y: 1.05;
+  transform: var(--tw-transform);
+}
+
+.duration-500 {
+  transition-duration: 500ms;
+}
+
+.text-5xl {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.font-extrabold {
+  font-weight: 800;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.leading-relaxed {
+  line-height: 1.625;
+}
+
+.max-w-3xl {
+  max-width: 48rem;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.py-16 {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.md\:flex-row {
+  flex-direction: row;
+}
+
+.space-y-8 > *:not(:first-child) {
+  margin-top: 2rem;
+}
+
+.md\:space-y-0 > *:not(:first-child) {
+  margin-top: 0;
+}
+
+.md\:space-x-12 > *:not(:first-child) {
+  margin-left: 3rem;
+}
+
+.md\:w-1\/2 {
+  width: 50%;
+}
+
+.md\:text-left {
+  text-align: left;
+}
+
+.text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.list-disc {
+  list-style-type: disc;
+}
+
+.list-inside {
+  list-style-position: inside;
+}
+
+.space-y-2 > *:not(:first-child) {
+  margin-top: 0.5rem;
+}
+
+.ml-4 {
+  margin-left: 1rem;
+}
+
+.mt-8 {
+  margin-top: 2rem;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.shadow-xl {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.md\:flex-row-reverse {
+  flex-direction: row-reverse;
+}
+
+.mt-10 {
+  margin-top: 2.5rem;
+}
+
+.backdrop-blur-md {
+  backdrop-filter: blur(8px);
+}
+
+.mt-12 {
+  margin-top: 3rem;
+}
+
+.shadow-inner {
+  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+}
+
+/* Specific glass-morphism style */
+.glass-card {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+.glass-img {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 1s ease-out forwards;
+  opacity: 0;
+}
+
+.delay-200 {
+  animation-delay: 0.2s;
+}
+.delay-100 {
+  animation-delay: 0.1s;
+}
+.delay-300 {
+  animation-delay: 0.3s;
+}
+.delay-400 {
+  animation-delay: 0.4s;
+}
+.delay-500 {
+  animation-delay: 0.5s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 2s infinite ease-in-out;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .md\:flex-row {
+    flex-direction: column;
+  }
+  .md\:flex-row-reverse {
+    flex-direction: column;
+  }
+  .md\:w-1\/2 {
+    width: 100%;
+  }
+  .md\:space-x-12 > *:not(:first-child) {
+    margin-left: 0;
+  }
+  .space-y-8 > *:not(:first-child):not(.md\:space-y-0 > *:not(:first-child)) {
+    margin-top: 2rem;
+  }
+  header nav ul {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 1rem;
+  }
+  header nav li {
+    margin-left: 0 !important;
+    margin-bottom: 0.5rem;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  h2 {
+    font-size: 2.5rem;
+  }
+  h3 {
+    font-size: 2rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+ <header class="py-4 px-6 fixed w-full top-0 z-50 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-3xl font-bold tracking-wide">🍣 寿司ネタ研究レポート</h1>
+      <nav>
+        <ul class="flex space-x-6">
+          <li><a href="#intro" class="hover:text-accent transition duration-300 ease-in-out text-lg">はじめに</a></li>
+          <li><a href="#maguro" class="hover:text-accent transition duration-300 ease-in-out text-lg">マグロ</a></li>
+          <li><a href="#salmon" class="hover:text-accent transition duration-300 ease-in-out text-lg">サーモン</a></li>
+          <li><a href="#soft-bodied" class="hover:text-accent transition duration-300 ease-in-out text-lg">イカ・タコ</a></li>
+          <li><a href="#shrimp" class="hover:text-accent transition duration-300 ease-in-out text-lg">エビ</a></li>
+          <li><a href="#white-fish" class="hover:text-accent transition duration-300 ease-in-out text-lg">白身魚</a></li>
+          <li><a href="#tamagoyaki" class="hover:text-accent transition duration-300 ease-in-out text-lg">卵焼き</a></li>
+          <li><a href="#conclusion" class="hover:text-accent transition duration-300 ease-in-out text-lg">まとめ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pt-24">
+    <section id="intro" class="section py-20 px-6 text-center shadow-lg mb-12 rounded-lg relative overflow-hidden container mx-auto transform hover:scale-105 transition-transform duration-500 glass-card">
+      <h2 class="text-5xl font-extrabold mb-6 animate-fade-in">寿司ネタのそれぞれの強みに関するレポート ✨</h2>
+      <p class="text-xl leading-relaxed max-w-3xl mx-auto animate-fade-in delay-200">寿司は、その長い歴史の中で多様なネタを取り入れ、それぞれのネタが持つ独自の風味、食感、栄養価によって、世界中で愛される料理へと発展してきました。ここでは、代表的な寿司ネタが持つそれぞれの強みに焦点を当てて報告します。</p>
+    </section>
+
+    <section id="maguro" class="section py-16 px-6 mb-12 rounded-lg shadow-lg container mx-auto glass-card flex flex-col md:flex-row items-center space-y-8 md:space-y-0 md:space-x-12">
+      <div class="md:w-1/2 text-center md:text-left">
+        <h3 class="text-4xl font-bold mb-4">🍣 マグロ：海の宝石</h3>
+        <p class="text-lg leading-relaxed mb-4">マグロは、寿司ネタの王様とも称され、その赤身、中トロ、大トロといった様々な部位がそれぞれ異なる魅力を放っています。</p>
+        <ul class="list-disc list-inside text-left text-lg space-y-2 ml-4">
+          <li><strong class="text-accent">赤身:</strong> マグロ本来の旨味が凝縮されており、さっぱりとした味わいとしっかりとした食感が特徴です。鉄分やタンパク質が豊富で、ヘルシー志向の方にも人気があります。</li>
+          <li><strong class="text-accent">中トロ:</strong> 赤身と大トロの中間の脂の乗り具合が絶妙で、なめらかな口当たりとバランスの取れた旨味が楽しめます。</li>
+          <li><strong class="text-accent">大トロ:</strong> 口の中でとろけるような脂の甘みと濃厚なコクが最大の特徴であり、至福のひと時を与えてくれます。DHAやEPAといった不飽和脂肪酸も豊富に含まれており、健康面でも注目されています。</li>
+        </ul>
+        <button class="mt-8 btn">もっと詳しく</button>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="https://via.placeholder.com/400x300?text=MAGURO" alt="マグロ" class="rounded-lg shadow-xl glass-img animate-float" />
+      </div>
+    </section>
+
+    <section id="salmon" class="section py-16 px-6 mb-12 rounded-lg shadow-lg container mx-auto glass-card flex flex-col md:flex-row-reverse items-center space-y-8 md:space-y-0 md:space-x-12">
+      <div class="md:w-1/2 text-center md:text-left">
+        <h3 class="text-4xl font-bold mb-4">🧡 サーモン：とろける海の恵み</h3>
+        <p class="text-lg leading-relaxed mb-4">サーモンは、鮮やかなオレンジ色の身ととろけるような舌触りが特徴で、特に若年層や外国人に絶大な人気を誇ります。脂の乗りが良く、クリーミーな味わいは、醤油だけでなくマヨネーズやアボカドとも相性が良く、創作寿司にも多く用いられます。ビタミンDやオメガ3脂肪酸が豊富で、骨の健康維持や心臓病予防にも役立つとされています。</p>
+        <button class="mt-8 btn">レシピを見る</button>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="https://via.placeholder.com/400x300?text=SALMON" alt="サーモン" class="rounded-lg shadow-xl glass-img animate-float delay-100" />
+      </div>
+    </section>
+
+    <section id="soft-bodied" class="section py-16 px-6 mb-12 rounded-lg shadow-lg container mx-auto glass-card flex flex-col md:flex-row items-center space-y-8 md:space-y-0 md:space-x-12">
+      <div class="md:w-1/2 text-center md:text-left">
+        <h3 class="text-4xl font-bold mb-4">🦑 イカ・タコ：独特の食感</h3>
+        <p class="text-lg leading-relaxed mb-4">イカやタコといった軟体動物も、寿司ネタとして多様な魅力を持っています。</p>
+        <ul class="list-disc list-inside text-left text-lg space-y-2 ml-4">
+          <li><strong class="text-accent">イカ:</strong> コリコリとした独特の食感と、噛むほどに広がる上品な甘みが特徴です。低脂肪で高タンパク質であり、ヘルシー志向の方に選ばれることが多いです。</li>
+          <li><strong class="text-accent">タコ:</strong> 弾力のある食感と磯の香りが特徴で、噛み応えがあるため満足感を得やすいネタです。タウリンが豊富で、疲労回復や肝機能の強化に効果があるとされています。</li>
+        </ul>
+        <button class="mt-8 btn">驚きの事実</button>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="https://via.placeholder.com/400x300?text=SQUID_OCTOPUS" alt="イカ・タコ" class="rounded-lg shadow-xl glass-img animate-float delay-200" />
+      </div>
+    </section>
+
+    <section id="shrimp" class="section py-16 px-6 mb-12 rounded-lg shadow-lg container mx-auto glass-card flex flex-col md:flex-row-reverse items-center space-y-8 md:space-y-0 md:space-x-12">
+      <div class="md:w-1/2 text-center md:text-left">
+        <h3 class="text-4xl font-bold mb-4">🦐 エビ：彩り豊かな一品</h3>
+        <p class="text-lg leading-relaxed mb-4">エビは、その鮮やかな赤色とプリプリとした食感が寿司を華やかに彩ります。甘エビに代表されるような甘みのあるエビは、生のまま握られることが多く、濃厚な甘みが楽しめます。茹でたエビは、香ばしさと弾力のある食感が特徴で、老若男女問わず親しまれています。高タンパク質で低脂肪であり、アスタキサンチンという抗酸化作用のある成分も含まれています。</p>
+        <button class="mt-8 btn">栄養効果</button>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="https://via.placeholder.com/400x300?text=SHRIMP" alt="エビ" class="rounded-lg shadow-xl glass-img animate-float delay-300" />
+      </div>
+    </section>
+
+    <section id="white-fish" class="section py-16 px-6 mb-12 rounded-lg shadow-lg container mx-auto glass-card flex flex-col md:flex-row items-center space-y-8 md:space-y-0 md:space-x-12">
+      <div class="md:w-1/2 text-center md:text-left">
+        <h3 class="text-4xl font-bold mb-4">🐟 白身魚：繊細な味わい</h3>
+        <p class="text-lg leading-relaxed mb-4">白身魚は、鯛、ヒラメ、カンパチなど種類が豊富で、それぞれ異なる繊細な味わいと上品な食感が魅力です。</p>
+        <ul class="list-disc list-inside text-left text-lg space-y-2 ml-4">
+          <li><strong class="text-accent">鯛:</strong> 淡白でありながらも噛むほどに旨味が広がり、その美しい白身は縁起物としても重宝されます。</li>
+          <li><strong class="text-accent">ヒラメ:</strong> きめ細やかな身と上品な脂の乗りが特徴で、ポン酢や塩でシンプルに味わうことで、その繊細な風味を最大限に引き出すことができます。</li>
+          <li><strong class="text-accent">カンパチ:</strong> 程よい脂としっかりとした身質が特徴で、歯ごたえも楽しめます。</li>
+        </ul>
+        <p class="text-lg leading-relaxed mt-4">これらの白身魚は、低脂肪で高タンパク質であり、幅広い年代層に支持されています。</p>
+        <button class="mt-8 btn">種類を探す</button>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="https://via.placeholder.com/400x300?text=WHITE_FISH" alt="白身魚" class="rounded-lg shadow-xl glass-img animate-float delay-400" />
+      </div>
+    </section>
+
+    <section id="tamagoyaki" class="section py-16 px-6 mb-12 rounded-lg shadow-lg container mx-auto glass-card flex flex-col md:flex-row-reverse items-center space-y-8 md:space-y-0 md:space-x-12">
+      <div class="md:w-1/2 text-center md:text-left">
+        <h3 class="text-4xl font-bold mb-4">🍳 卵焼き：優しい甘み</h3>
+        <p class="text-lg leading-relaxed mb-4">卵焼きは、甘みのあるふわふわとした食感と、出汁の効いた優しい味わいが特徴です。魚介類が苦手な方や子供にも人気があり、寿司の箸休めとしても親しまれています。良質なタンパク質が豊富で、特にビタミンAやB群も含むため、栄養価も高いです。</p>
+        <button class="mt-8 btn">秘伝のレシピ</button>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="https://via.placeholder.com/400x300?text=TAMAGOYAKI" alt="卵焼き" class="rounded-lg shadow-xl glass-img animate-float delay-500" />
+      </div>
+    </section>
+
+    <section id="conclusion" class="section py-20 px-6 text-center shadow-lg rounded-lg relative overflow-hidden container mx-auto transform hover:scale-105 transition-transform duration-500 glass-card">
+      <h2 class="text-5xl font-extrabold mb-6 animate-fade-in">🍣 食体験の豊かさ 🥢</h2>
+      <p class="text-xl leading-relaxed max-w-3xl mx-auto animate-fade-in delay-200">これらの寿司ネタは、それぞれが持つ独自の風味、食感、栄養価によって、日本の食文化を豊かに彩り、多くの人々を魅了し続けています。寿司職人の卓越した技術と、ネタ本来の強みが融合することで、他に類を見ない美食体験が提供されています。</p>
+      <button class="mt-10 btn animate-bounce-slow">寿司の世界へ！</button>
+    </section>
+  </main>
+
+  <footer class="py-8 px-6 text-center bg-transparent backdrop-filter backdrop-blur-md mt-12 shadow-inner">
+    <p class="text-lg">&copy; 2023 寿司ネタ研究会. All rights reserved. ✨</p>
+  </footer>
+
+  <script>
+
+  </script>
+</body>
+</html>
